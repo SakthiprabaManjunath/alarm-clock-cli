@@ -60,7 +60,35 @@ AI tools were used to:
 * Review implementation ideas
 * Improve documentation
 
-Generated outputs were manually reviewed, validated, and adapted before implementation.
+## Implementation Plan
+
+### Phase 1
+
+Understand requirements and define scope.
+
+### Phase 2
+
+Design application structure.
+
+- Alarm class
+- AlarmManager class
+
+### Phase 3
+
+Implement core features.
+
+- Add alarm
+- List alarms
+- Delete alarms
+- Trigger alarms
+
+### Phase 4
+
+Validate inputs and test functionality.
+
+### Phase 5
+
+Document design decisions and future enhancements.
 
 ## Project Structure
 
