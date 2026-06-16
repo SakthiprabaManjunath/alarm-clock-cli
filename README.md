@@ -6,48 +6,93 @@ Build a command-line alarm clock application in Python.
 
 ## Requirement Refinement
 
-Since detailed requirements were not provided, the following assumptions were made:
+Since no detailed specification was provided, assumptions were made to define a practical scope for the solution.
 
 ### Functional Requirements
 
-- Add alarm
-- View alarms
-- Delete alarms
-- Trigger alarm when time matches
+* Add alarm
+* List alarms
+* Delete alarms
+* Trigger alarm when current time matches configured time
 
 ### Non Functional Requirements
 
-- Python CLI application
-- No database
-- Maintainable code
+* Python CLI application
+* No database
+* Maintainable and modular design
+* Uses only standard library
 
 ## Assumptions
 
-- Alarm time is entered in HH:MM format.
-- Alarm exists only while application is running.
+* Time format is HH:MM (24-hour format)
+* Alarms are stored in memory only
+* Application runs continuously while monitoring alarms
 
 ## Design Decisions
 
-The application uses:
+### Alarm Class
 
-- Alarm class
-- AlarmManager class
+Represents a single alarm.
 
-This separates alarm data from alarm operations.
+Attributes:
+
+* alarm_time
+* label
+* active
+
+### AlarmManager Class
+
+Responsible for:
+
+* Creating alarms
+* Listing alarms
+* Deleting alarms
+* Monitoring alarms
+
+This separation improves maintainability and follows object-oriented design principles.
 
 ## AI Usage
 
-AI was used to:
+AI tools were used to:
 
-- Refine requirements
-- Design application structure
-- Review implementation approach
+* Refine requirements
+* Explore design alternatives
+* Review implementation ideas
+* Improve documentation
 
-All generated outputs were manually reviewed and validated before implementation.
+Generated outputs were manually reviewed, validated, and adapted before implementation.
+
+## Project Structure
+
+AlarmClockCLI/
+
+├── main.py
+
+├── alarm.py
+
+├── alarm_manager.py
+
+├── README.md
+
+└── requirements.txt
+
+## Running the Application
+
+python main.py
+
+## Features
+
+* Add Alarm
+* List Alarms
+* Delete Alarm
+* Input Validation
+* Alarm Trigger Monitoring
+* Active/Triggered Status Tracking
 
 ## Future Improvements
 
-- Snooze
-- Recurring alarms
-- Alarm sounds
-- Persistent storage
+* Recurring alarms
+* Snooze functionality
+* Persistent storage
+* Sound notifications
+* Time zone support
