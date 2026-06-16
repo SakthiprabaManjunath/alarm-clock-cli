@@ -30,12 +30,15 @@ class AlarmManager:
             print("Invalid alarm selection.")
             return
 
-        removed_alarm = self.alarms.pop(index)
+        # removed_alarm = self.alarms.pop(index)
 
-        print(
-            f"Deleted alarm: "
-            f"{removed_alarm.label}"
-        )
+        # print(
+        #     f"Deleted alarm: "
+        #     f"{removed_alarm.label}"
+        # )
+        self.alarms.pop(index)
+
+        print("Alarm deleted.")
 
     def check_alarms(self):
 

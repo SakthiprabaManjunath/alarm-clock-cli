@@ -44,6 +44,11 @@ def validate_time(alarm_time):
 
 while True:
 
+    print(
+        f"\nCurrent Time: "
+        f"{datetime.now().strftime('%H:%M:%S')}"
+    )
+
     print("\n")
     print("=" * 40)
     print("PYTHON CLI ALARM CLOCK")
