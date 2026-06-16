@@ -51,35 +51,16 @@ Responsible for:
 
 This separation improves maintainability and follows object-oriented design principles.
 
-## Implementation Plan
+## AI Usage
 
-### Phase 1
+AI tools were used to:
 
-Understand requirements and define scope.
+* Refine requirements
+* Explore design alternatives
+* Review implementation ideas
+* Improve documentation
 
-### Phase 2
-
-Design application structure.
-
-- Alarm class
-- AlarmManager class
-
-### Phase 3
-
-Implement core features.
-
-- Add alarm
-- List alarms
-- Delete alarms
-- Trigger alarms
-
-### Phase 4
-
-Validate inputs and test functionality.
-
-### Phase 5
-
-Document design decisions and future enhancements.
+Generated outputs were manually reviewed, validated, and adapted before implementation.
 
 ## Project Structure
 
